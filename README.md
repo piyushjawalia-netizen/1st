@@ -1,3 +1,3 @@
 # 1st
 first repo
-AUTHOR - BATMAN
+.AUTHOR - BATMAN
